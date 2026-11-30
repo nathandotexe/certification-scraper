@@ -1,8 +1,8 @@
 # Cybersecurity Certification Demand
 
-### 16,034 job postings scanned on 2026-11-16
+### 16,295 job postings scanned on 2026-11-30
 
-From those, **838** were isolated as cybersecurity roles across 76 employers.
+From those, **946** were isolated as cybersecurity roles across 76 employers.
 Every number below is the real count of postings whose full text names the certification.
 Data sources: workday, greenhouse.
 
@@ -12,18 +12,18 @@ Data sources: workday, greenhouse.
 
 | Rank | Certification | Issuer | Postings | Share |
 |-----:|---------------|--------|---------:|------:|
-| 1 | CISSP | ISC2 | 162 | 19.3% |
-| 2 | GIAC (other) | GIAC | 85 | 10.1% |
-| 3 | CISM | ISACA | 82 | 9.8% |
-| 4 | OSCP | OffSec | 63 | 7.5% |
-| 5 | CISA | ISACA | 58 | 6.9% |
-| 6 | CompTIA Security+ | CompTIA | 56 | 6.7% |
-| 7 | CCSP | ISC2 | 42 | 5.0% |
-| 8 | GIAC GCIH | GIAC | 42 | 5.0% |
-| 9 | CEH | EC-Council | 32 | 3.8% |
-| 10 | CompTIA CySA+ | CompTIA | 29 | 3.5% |
-| 11 | GIAC GPEN | GIAC | 25 | 3.0% |
-| 12 | CRISC | ISACA | 18 | 2.1% |
+| 1 | CISSP | ISC2 | 198 | 20.9% |
+| 2 | CompTIA Security+ | CompTIA | 109 | 11.5% |
+| 3 | GIAC (other) | GIAC | 92 | 9.7% |
+| 4 | CISM | ISACA | 90 | 9.5% |
+| 5 | CISA | ISACA | 60 | 6.3% |
+| 6 | OSCP | OffSec | 60 | 6.3% |
+| 7 | GIAC GCIH | GIAC | 57 | 6.0% |
+| 8 | CEH | EC-Council | 56 | 5.9% |
+| 9 | CCSP | ISC2 | 55 | 5.8% |
+| 10 | CompTIA CySA+ | CompTIA | 43 | 4.5% |
+| 11 | GIAC GCIA | GIAC | 28 | 3.0% |
+| 12 | CCNA | Cisco | 27 | 2.9% |
 
 ---
 
@@ -31,7 +31,7 @@ Data sources: workday, greenhouse.
 
 <img src="assets/cissp.png" alt="CISSP" height="84">
 
-**162** of 838 cybersecurity postings — **19.3%**
+**198** of 946 cybersecurity postings — **20.9%**
 
 `████████████████████████████████`
 
@@ -39,39 +39,39 @@ Issuer: ISC2
 
 ---
 
-## 2. GIAC (other)
+## 2. CompTIA Security+
+
+<img src="assets/security-plus.png" alt="CompTIA Security+" height="84">
+
+**109** of 946 cybersecurity postings — **11.5%**
+
+`██████████████████░░░░░░░░░░░░░░`
+
+Issuer: CompTIA
+
+---
+
+## 3. GIAC (other)
 
 <img src="assets/giac.svg" alt="GIAC (other)" height="84">
 
-**85** of 838 cybersecurity postings — **10.1%**
+**92** of 946 cybersecurity postings — **9.7%**
 
-`█████████████████░░░░░░░░░░░░░░░`
+`███████████████░░░░░░░░░░░░░░░░░`
 
 Issuer: GIAC
 
 ---
 
-## 3. CISM
+## 4. CISM
 
 <img src="assets/cism.png" alt="CISM" height="84">
 
-**82** of 838 cybersecurity postings — **9.8%**
+**90** of 946 cybersecurity postings — **9.5%**
 
-`████████████████░░░░░░░░░░░░░░░░`
+`███████████████░░░░░░░░░░░░░░░░░`
 
 Issuer: ISACA
-
----
-
-## 4. OSCP
-
-<img src="assets/oscp.svg" alt="OSCP" height="84">
-
-**63** of 838 cybersecurity postings — **7.5%**
-
-`████████████░░░░░░░░░░░░░░░░░░░░`
-
-Issuer: OffSec
 
 ---
 
@@ -79,59 +79,59 @@ Issuer: OffSec
 
 <img src="assets/cisa.png" alt="CISA" height="84">
 
-**58** of 838 cybersecurity postings — **6.9%**
+**60** of 946 cybersecurity postings — **6.3%**
 
-`███████████░░░░░░░░░░░░░░░░░░░░░`
+`██████████░░░░░░░░░░░░░░░░░░░░░░`
 
 Issuer: ISACA
 
 ---
 
-## 6. CompTIA Security+
+## 6. OSCP
 
-<img src="assets/security-plus.png" alt="CompTIA Security+" height="84">
+<img src="assets/oscp.svg" alt="OSCP" height="84">
 
-**56** of 838 cybersecurity postings — **6.7%**
+**60** of 946 cybersecurity postings — **6.3%**
 
-`███████████░░░░░░░░░░░░░░░░░░░░░`
+`██████████░░░░░░░░░░░░░░░░░░░░░░`
 
-Issuer: CompTIA
-
----
-
-## 7. CCSP
-
-<img src="assets/ccsp.png" alt="CCSP" height="84">
-
-**42** of 838 cybersecurity postings — **5.0%**
-
-`████████░░░░░░░░░░░░░░░░░░░░░░░░`
-
-Issuer: ISC2
+Issuer: OffSec
 
 ---
 
-## 8. GIAC GCIH
+## 7. GIAC GCIH
 
 <img src="assets/gcih.svg" alt="GIAC GCIH" height="84">
 
-**42** of 838 cybersecurity postings — **5.0%**
+**57** of 946 cybersecurity postings — **6.0%**
 
-`████████░░░░░░░░░░░░░░░░░░░░░░░░`
+`█████████░░░░░░░░░░░░░░░░░░░░░░░`
 
 Issuer: GIAC
 
 ---
 
-## 9. CEH
+## 8. CEH
 
 <img src="assets/ceh.png" alt="CEH" height="84">
 
-**32** of 838 cybersecurity postings — **3.8%**
+**56** of 946 cybersecurity postings — **5.9%**
 
-`██████░░░░░░░░░░░░░░░░░░░░░░░░░░`
+`█████████░░░░░░░░░░░░░░░░░░░░░░░`
 
 Issuer: EC-Council
+
+---
+
+## 9. CCSP
+
+<img src="assets/ccsp.png" alt="CCSP" height="84">
+
+**55** of 946 cybersecurity postings — **5.8%**
+
+`█████████░░░░░░░░░░░░░░░░░░░░░░░`
+
+Issuer: ISC2
 
 ---
 
@@ -139,19 +139,19 @@ Issuer: EC-Council
 
 <img src="assets/cysa-plus.png" alt="CompTIA CySA+" height="84">
 
-**29** of 838 cybersecurity postings — **3.5%**
+**43** of 946 cybersecurity postings — **4.5%**
 
-`██████░░░░░░░░░░░░░░░░░░░░░░░░░░`
+`███████░░░░░░░░░░░░░░░░░░░░░░░░░`
 
 Issuer: CompTIA
 
 ---
 
-## 11. GIAC GPEN
+## 11. GIAC GCIA
 
-<img src="assets/gpen.svg" alt="GIAC GPEN" height="84">
+<img src="assets/gcia.svg" alt="GIAC GCIA" height="84">
 
-**25** of 838 cybersecurity postings — **3.0%**
+**28** of 946 cybersecurity postings — **3.0%**
 
 `█████░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
@@ -159,15 +159,15 @@ Issuer: GIAC
 
 ---
 
-## 12. CRISC
+## 12. CCNA
 
-<img src="assets/crisc.png" alt="CRISC" height="84">
+<img src="assets/ccna.png" alt="CCNA" height="84">
 
-**18** of 838 cybersecurity postings — **2.1%**
+**27** of 946 cybersecurity postings — **2.9%**
 
 `████░░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
-Issuer: ISACA
+Issuer: Cisco
 
 ---
 
